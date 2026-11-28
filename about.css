@@ -1,66 +1,144 @@
 
-/* How to Use Section */
-.how-to {
-    margin-top: 40px;
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.how-to h2 {
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+/* Navigation */
+nav {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #2563eb;
+    background: #e8efff;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* Main Container */
+.container {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.container h2 {
+    color: #2563eb;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.intro {
     margin-bottom: 25px;
+    color: #555;
+    font-size: 16px;
 }
 
-.how-to ol {
-    padding-left: 40px;
-    margin-bottom: 30px;
+/* About Cards */
+.about-card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
 }
 
-.how-to li {
-    font-size: 18px;
-    line-height: 1.9;
+.about-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
 }
 
-.how-to p {
-    margin-top: 20px;
+.about-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+    font-size: 21px;
 }
 
-/* Team Section */
-.team-section {
-    margin-top: 45px;
+.about-card p {
+    line-height: 1.8;
+    color: #555;
 }
 
-.team-section h2 {
-    margin-bottom: 25px;
+/* Lists */
+.about-card ul {
+    padding-left: 22px;
 }
 
-/* Team Cards */
-.team-cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+.about-card li {
+    margin-bottom: 10px;
+    color: #555;
 }
 
-.team-cards .card {
-    min-height: 180px;
-    transition: transform 0.3s;
+/* Footer */
+footer {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 35px;
 }
 
-.team-cards .card:hover {
-    transform: translateY(-5px);
-}
+/* Responsive Design */
+@media (max-width: 600px) {
 
-.team-cards h3 {
-    font-size: 23px;
-    margin-bottom: 25px;
-}
-
-.team-cards p {
-    font-size: 18px;
-}
-
-/* Mobile Responsive */
-@media (max-width: 750px) {
-
-    .team-cards {
-        grid-template-columns: 1fr;
+    header h1 {
+        font-size: 24px;
     }
 
+    nav a {
+        padding: 9px 12px;
+        margin: 4px;
+        font-size: 14px;
+    }
+
+    .container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .container h2 {
+        font-size: 23px;
+    }
+
+    .about-card {
+        padding: 18px;
+    }
 }
