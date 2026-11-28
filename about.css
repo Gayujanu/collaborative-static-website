@@ -1,144 +1,197 @@
 
-/* General Styling */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f2f5fc;
-    color: #333;
-    line-height: 1.6;
-}
-
-/* Header */
-header {
-    background: #2563eb;
+/* Navigation Bar */
+.navbar {
+    background: #1e3a8a;
     color: white;
-    text-align: center;
-    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
 }
 
-header h1 {
-    margin-bottom: 8px;
-    font-size: 30px;
-}
-
-/* Navigation */
-nav {
-    background: white;
-    padding: 15px;
-    text-align: center;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-}
-
-nav a {
-    display: inline-block;
+.navbar .logo {
+    color: white;
     text-decoration: none;
-    color: #2563eb;
-    background: #e8efff;
-    padding: 10px 16px;
-    margin: 5px;
-    border-radius: 7px;
-    transition: 0.3s;
-}
-
-nav a:hover,
-nav a.active {
-    background: #2563eb;
-    color: white;
-}
-
-/* Main Container */
-.container {
-    max-width: 950px;
-    margin: 35px auto;
-    padding: 20px;
-}
-
-.container h2 {
-    color: #2563eb;
     font-size: 28px;
-    margin-bottom: 12px;
+    font-weight: bold;
 }
 
-.intro {
-    margin-bottom: 25px;
-    color: #555;
-    font-size: 16px;
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    background: transparent;
+    padding: 0;
+    position: static;
 }
 
-/* About Cards */
-.about-card {
-    background: white;
-    padding: 25px;
-    margin: 20px 0;
-    border-radius: 12px;
-    border-left: 5px solid #2563eb;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+.navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 0;
     transition: 0.3s;
 }
 
-.about-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+.navbar .nav-links a:hover {
+    text-decoration: underline;
 }
 
-.about-card h3 {
-    color: #2563eb;
-    margin-bottom: 12px;
-    font-size: 21px;
+.navbar .nav-links a.active {
+    font-weight: bold;
+    text-decoration: underline;
 }
 
-.about-card p {
+/* Main Page Container */
+.page-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 45px 25px;
+}
+
+/* About Introduction */
+.about-intro {
+    padding: 20px 0;
+}
+
+.about-intro h1 {
+    color: #1e3a8a;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.about-intro p {
+    font-size: 18px;
     line-height: 1.8;
     color: #555;
 }
 
-/* Lists */
-.about-card ul {
-    padding-left: 22px;
+/* How to Use Section */
+.how-to {
+    margin-top: 30px;
 }
 
-.about-card li {
-    margin-bottom: 10px;
+.how-to h2,
+.team-section h2 {
+    color: #1e3a8a;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.how-to ol {
+    padding-left: 35px;
+    margin-bottom: 20px;
+}
+
+.how-to li {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #444;
+    padding-left: 5px;
+}
+
+.how-to p {
+    margin-top: 20px;
+    font-size: 17px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Team Section */
+.team-section {
+    margin-top: 45px;
+}
+
+.team-section h2 {
+    margin-bottom: 25px;
+}
+
+/* Team Cards */
+.team-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.team-cards .card {
+    background: white;
+    padding: 30px 22px;
+    min-height: 160px;
+    border-radius: 12px;
+    border-top: 4px solid #1e3a8a;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.team-cards .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.team-cards h3 {
+    font-size: 22px;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.team-cards p {
+    font-size: 16px;
+    line-height: 1.7;
     color: #555;
 }
 
 /* Footer */
 footer {
-    background: #2563eb;
+    background: #1e3a8a;
     color: white;
     text-align: center;
-    padding: 18px;
-    margin-top: 35px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
 }
 
 /* Responsive Design */
-@media (max-width: 600px) {
+@media (max-width: 750px) {
 
-    header h1 {
-        font-size: 24px;
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 20px;
     }
 
-    nav a {
-        padding: 9px 12px;
-        margin: 4px;
-        font-size: 14px;
+    .navbar .nav-links {
+        gap: 20px;
     }
 
-    .container {
-        margin: 20px auto;
-        padding: 15px;
+    .team-cards {
+        grid-template-columns: 1fr;
     }
 
-    .container h2 {
-        font-size: 23px;
+    .about-intro h1 {
+        font-size: 32px;
     }
 
-    .about-card {
-        padding: 18px;
+    .how-to h2,
+    .team-section h2 {
+        font-size: 25px;
     }
+
+    .page-container {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .navbar .nav-links {
+        gap: 12px;
+    }
+
+    .navbar .nav-links a {
+        font-size: 15px;
+    }
+
 }

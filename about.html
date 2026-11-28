@@ -1,89 +1,102 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Todo App</title>
+
+    <title>About - TaskMate</title>
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="overall.css">
+
+    <!-- About Page CSS -->
     <link rel="stylesheet" href="about.css">
 </head>
+
 <body>
 
-    <!-- Header Section -->
-    <header>
-        <h1>My Todo App</h1>
-        <p>Plan Your Day | Complete Your Tasks</p>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">TaskMate</a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
     </header>
 
-    <!-- Navigation Bar -->
-    <nav>
-        <a href="home.html">Home</a>
-        <a href="add-task.html">Add Task</a>
-        <a href="view-task.html">View Tasks</a>
-        <a href="statistics.html">Statistics</a>
-        <a href="settings.html">Settings</a>
-        <a href="about.html" class="active">About</a>
-    </nav>
-
     <!-- Main Content -->
-    <div class="container">
+    <main class="page-container">
 
-        <h2>About Our Project</h2>
-        <p class="intro">
-            Welcome to My Todo App! A simple and useful platform
-            to organize your daily tasks and manage your time.
-        </p>
+        <!-- About Introduction -->
+        <section class="about-intro">
+            <h1>About TaskMate</h1>
 
-        <!-- Project Information -->
-        <div class="about-card">
-            <h3>Our Todo App</h3>
             <p>
-                Our Todo App is designed to help users manage their
-                daily activities easily. Users can organize tasks,
-                track their progress and complete their work on time.
+                TaskMate is a simple to-do list application that helps
+                you remember and manage your daily activities.
+                It was developed by our team as a group project
+                to learn HTML, CSS, Git and GitHub.
             </p>
-        </div>
+        </section>
 
-        <!-- Technologies -->
-        <div class="about-card">
-            <h3>Technologies Used</h3>
+        <!-- How to Use -->
+        <section class="how-to">
 
-            <ul>
-                <li><strong>HTML5:</strong> Creates the website structure.</li>
-                <li><strong>CSS3:</strong> Designs and styles the website.</li>
-                <li><strong>GitHub:</strong> Helps manage project code and team collaboration.</li>
-            </ul>
-        </div>
+            <h2>How to Use It</h2>
 
-        <!-- Project Goal -->
-        <div class="about-card">
-            <h3>Our Goal</h3>
+            <ol>
+                <li>Type a task in the box on the Home page.</li>
+                <li>Click Add or press Enter.</li>
+                <li>Tick the checkbox when a task is completed.</li>
+                <li>Click Delete to remove a task.</li>
+            </ol>
+
             <p>
-                Our main goal is to make daily task management simple.
-                We want to help users stay organized, save time
-                and improve their productivity.
+                Your tasks are saved in your browser,
+                so they remain available even after you close the page.
             </p>
-        </div>
 
-        <!-- Features -->
-        <div class="about-card">
-            <h3>Application Features</h3>
+        </section>
 
-            <ul>
-                <li>Organize daily tasks.</li>
-                <li>Add and view tasks.</li>
-                <li>Track completed and pending tasks.</li>
-                <li>View task statistics.</li>
-                <li>Customize application settings.</li>
-            </ul>
-        </div>
+        <!-- Team Members -->
+        <section class="team-section">
 
-    </div>
+            <h2>Meet the Team</h2>
+
+            <div class="team-cards">
+
+                <div class="card">
+                    <h3>Member 1</h3>
+                    <p>Repository Owner & Contact Page</p>
+                </div>
+
+                <div class="card">
+                    <h3>Member 2</h3>
+                    <p>Home Page Development</p>
+                </div>
+
+                <div class="card">
+                    <h3>Member 3</h3>
+                    <p>About Page Development</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 My Todo App | All Rights Reserved</p>
+        <p>© 2026 TaskMate. Built by our team on GitHub.</p>
     </footer>
 
 </body>
+
 </html>
